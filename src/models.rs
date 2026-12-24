@@ -5,7 +5,7 @@
     pub x: usize,
     pub y: usize,
     pub width: usize,
-    pub length: usize,
+    pub height: usize,
  }
 
  pub enum MeasurementType {
