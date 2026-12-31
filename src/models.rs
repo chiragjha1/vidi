@@ -37,5 +37,16 @@
     pub timestamp_ms: u64,
     pub values: HashMap<String, f64>
  }
+pub struct FindRule {
+    pub state_name: String,
+    pub min_duration_ms: u64,
+}
 
+pub struct Program {
+    pub regions: Vec<Region>,
+    pub signals: Vec<Signal>,
+    pub states: Vec<StateRule>,
+    pub print_durations: Vec<String>,
+    pub find_rules: Vec<FindRule>,
+}
  

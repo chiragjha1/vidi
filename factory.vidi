@@ -1,2 +1,10 @@
 REGION red_lamp 532 142 20 16
 REGION green_lamp 532 190 20 16
+SIGNAL red MEAN_RED red_lamp
+SIGNAL green MEAN_GREEN green_lamp
+STATE running green > 150
+STATE stopped red > 150
+PRINT DURATION running
+PRINT DURATION stopped
+PRINT DURATION unknown
+FIND stopped FOR 4s
